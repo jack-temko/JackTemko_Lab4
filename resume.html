@@ -1,0 +1,153 @@
+<!-- This was copied from a previous project I worked on -->
+
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link href="https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap"
+        rel="stylesheet">
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style type="text/tailwindcss">
+        body {
+                width: 8in;
+                height: 8.5in;
+                overflow: hidden;
+            }
+
+            @page {
+                margin: 0;
+            }
+
+            @theme {
+                --font-rubik: "Rubik", sans-serif;
+                --color-blue: #4287f5;
+            }
+        </style>
+</head>
+
+<body class="m-6 font-rubik font-light">
+    <!-- Top -->
+    <div class="flex items-center">
+        <div class="grow">
+            <div class="text-5xl font-bold">Jack Temko</div>
+            <div class="mt-2 text-2xl font-bold text-blue">Software Engineer</div>
+            <div class="mt-2 flex gap-8">
+                <div>jacktemko2@gmail.com</div>
+                <div>(410) 300-2048</div>
+                <div>Shawnee, Kansas</div>
+            </div>
+            <div class="mt-2 flex gap-8">
+                <div>https://linkedin.com/in/jacktemko</div>
+                <div">https://github.com/jack-temko
+            </div>
+        </div>
+        <!-- helo -->
+        <img class="h-40" src="headshot.jpg">
+    </div>
+
+    <!-- Middle -->
+    <div class="mt-8 flex gap-10">
+        <!-- Left Column -->
+        <div class="w-5/9">
+            <!-- Work Experience -->
+            <div class="text-2xl font-bold uppercase border-b-3">Work Experience</div>
+
+            <!-- Cornerstone Integration -->
+            <div class="mt-2 text-xl">Embedded Engineer - Intern</div>
+            <div class="font-bold text-blue">Cornerstone Integration</div>
+            <div class="flex gap-10">
+                <div>Feb 2025 - Current</div>
+                <div>Lawrence, KS</div>
+            </div>
+            <ul class="ml-6 list-disc list-outside">
+                <li>Led hardware software development and system integration with a focus on secure communications
+                    systems.</li>
+            </ul>
+
+            <!-- SOFTwarefare -->
+            <div class="mt-6 text-xl">Backend Engineer - Intern</div>
+            <div class="font-bold text-blue">SOFTwarfare</div>
+            <div class="flex gap-10">
+                <div>Jun 2024 - Current</div>
+                <div>Prairie Village, KS</div>
+            </div>
+            <ul class="ml-6 list-disc list-outside">
+                <li>Developed comprehensive system tests to enhance software reliability across 10+ modules,
+                    significantly reducing bug incidence while speeding up development.</li>
+                <li>Engineered a custom Go-lang ORM library, boosting security by reducing reliance on open-source
+                    solutions.</li>
+                <li>Revamped the team's email template generation process, enhancing ease of use and produced
+                    comprehensive documentation that streamlined onboarding and reduced usage errors.</li>
+            </ul>
+
+            <!-- Skills -->
+            <div class="mt-8 text-2xl font-bold uppercase border-b-3">Skills</div>
+            <ul class="mt-2 ml-6 list-disc list-outside">
+                <li>Go (Golang)</li>
+                <li>JavaScript & TypeScript</li>
+                <li>NodeJS</li>
+                <li>Python</li>
+                <li>Docker</li>
+                <li>Embedded Development</li>
+                <li>MoTeC M1 Deveopment</li>
+                <li>Automotive Communication Networks</li>
+            </ul>
+        </div>
+
+        <!-- Right Column -->
+        <div class="w-4/9">
+            <!-- Education -->
+            <div class="text-2xl font-bold uppercase border-b-3">Education</div>
+
+            <!-- College -->
+            <div class="mt-2 text-xl">Master of Engineering - MEng Computer Science</div>
+            <div class="font-bold text-blue">The University of Kansas</div>
+            <div class="flex gap-10">
+                <div>Aug 2024 - Current</div>
+                <div>Lawrence, KS</div>
+            </div>
+            <div>4.0 / 4.0</div>
+            <div class="font-bold">Awards</div>
+            <ul class="ml-6 list-disc list-outside">
+                <li>Honor Roll, Fall 2024</li>
+            </ul>
+
+            <!-- High School -->
+            <div class="mt-6 text-xl">High School Diploma</div>
+            <div class="font-bold text-blue">Shawnee Mission West High School</div>
+            <div class="flex gap-10">
+                <div>Jan 2022 - Jan 2024</div>
+                <div>Shawnee, KS</div>
+            </div>
+            <div>4.5 / 4.0</div>
+            <div class="font-bold">Awards</div>
+            <ul class="ml-6 list-disc list-outside">
+                <li>Honor Roll, Every Semester</li>
+            </ul>
+
+            <!-- Clubs -->
+            <div class="mt-8 text-2xl font-bold uppercase border-b-3">Clubs</div>
+
+            <!-- Jayhawk Motorsports -->
+            <div class="mt-2 text-xl">Jayhawk Motorsports</div>
+            <div class="font-bold text-blue">Lead Firmware Developer</div>
+            <div class="flex gap-10">
+                <div>Aug 2024 - Current</div>
+                <div>Lawrence, KS</div>
+            </div>
+            <ul class="ml-6 list-disc list-outside">
+                <li>Led firmware development for JMS's 2025 fully electric FSAE car using MoTeC's M1 Build and M1 Tune.
+                </li>
+                <li>Developed custom firmware to enable full system functionality and module communication.</li>
+                <li>Configured multiple CAN buses carrying hundreds of unique message frames.</li>
+                <li>Implemented advanced race systems including traction control, launch control, and torque vectoring.
+                </li>
+            </ul>
+        </div>
+    </div>
+</body>
+
+</html>
